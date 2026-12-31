@@ -880,7 +880,7 @@ namespace BetterCAS
                         sFileFailed = true;
                         return;
                     }
-                    Append("BetterCAS UI probes (docs/ui_compat/phase2.md). Build: " + BetterCASReport.BuildStamp + "\r\n\r\n");
+                    Append("BetterCAS UI probes. Build: " + BetterCASReport.BuildStamp + "\r\n\r\n");
                 }
                 Append(text + "\r\n\r\n");
             }

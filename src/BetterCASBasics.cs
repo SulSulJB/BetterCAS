@@ -488,10 +488,15 @@ namespace BetterCAS
         private static float DividerFullRight { get { return BCScale.S(301f); } }
 
         private const uint SkinTonePopupID = 0x05DB9717;
+        private const uint SkinToneGridID = 0x05DB9718;
         private const int SkinRowsMax = 7;
         private const int SkinRowsMin = 3;
         private const float SkinPopupFilterHeight = 42f;   // the All / EA / CC buttons row above the grid
         private const float SkinPopupBottomPad = 12f;      // room under the last row (EA's 8 left the last row on the frame)
+        private const float SkinPopupWidth = 270f;         // popup and grid as the layout has them
+        private const float SkinGridWidth = 254f;
+        private const float SkinBarRoom = 24f;             // the grid's own scroll bar, right of the cells
+        private const int SkinColumns = 6;
 
         private const uint PronounHeButtonID = 0x0BCA5101;
         private const uint PronounSheButtonID = 0x0BCA5102;
@@ -541,6 +546,16 @@ namespace BetterCAS
         // Skin filter (kept during the game) and the panel whose buttons are wired.
         private static int sSkinFilter = SkinFilterAll;
         private static CASBasics sSkinFilterPanel;
+
+        // Every tone listed by the last fill, whatever the filter: the popup keeps one width.
+        private static int sSkinToneCount;
+
+        private static readonly uint[] SkinFilterButtonIDs = new uint[] { SkinFilterAllButtonID, SkinFilterEAButtonID, SkinFilterCCButtonID };
+        private static readonly MethodInfo UpdateScrollbarMethod = typeof(ItemGrid).GetMethod("UpdateScrollbar", InstanceFlags);
+
+        // The filter buttons' own places, and the panel they were read from.
+        private static readonly float[] sSkinFilterLeft = new float[3];
+        private static CASBasics sSkinFilterLeftPanel;
 
         // Panels whose Pronoun / Attraction / Pregnancy buttons are wired.
         private static CASBasics sWiredPanel;
@@ -769,6 +784,8 @@ namespace BetterCAS
                 }
             }
 
+            sSkinToneCount = entries.Count;
+
             int filter = sSkinFilter;
             try
             {
@@ -905,7 +922,10 @@ namespace BetterCAS
             }
         }
 
-        // The popup shows as many rows (3 to 7) as fit above the bottom of the screen.
+        // The popup shows as many rows (3 to 7) as fit above the bottom of the screen. When
+        // there are more tones than that, it is made wider for the grid's own scroll bar: the
+        // game draws it right of the cells, where the popup had no room, and only the mouse
+        // wheel reached the other tones.
         private static void BCFitSkinTonePopup(CASBasics self)
         {
             Window popup = self.GetChildByID(SkinTonePopupID, true) as Window;
@@ -922,16 +942,71 @@ namespace BetterCAS
 
             // 42 px per row: the whole last row is inside the grid (it used to be 4 px short).
             float gridHeight = BCScale.S(rows * 42f);
-            grid.VisibleRows = (uint)rows;
+            float barRoom = sSkinToneCount > rows * SkinColumns ? BCScale.S(SkinBarRoom) : 0f;
             Rect gridArea = grid.Area;
-            gridArea.Set(gridArea.TopLeft.x, BCScale.S(SkinPopupFilterHeight), gridArea.BottomRight.x, BCScale.S(SkinPopupFilterHeight) + gridHeight);
+            gridArea.Set(gridArea.TopLeft.x, BCScale.S(SkinPopupFilterHeight),
+                gridArea.TopLeft.x + BCScale.S(SkinGridWidth) + barRoom, BCScale.S(SkinPopupFilterHeight) + gridHeight);
             grid.Area = gridArea;
+            grid.VisibleRows = (uint)rows;
+            // The cells' own area again (ItemGrid.UpdateGridSize): the bar goes at its right edge.
+            grid.GridPadding = grid.GridPadding;
 
             Rect popupArea = popup.Area;
             Vector2 popupTopLeft = popupArea.TopLeft;
             popupArea.Set(popupTopLeft.x, popupTopLeft.y,
-                popupArea.BottomRight.x, popupTopLeft.y + BCScale.S(SkinPopupFilterHeight + SkinPopupBottomPad) + gridHeight);
+                popupTopLeft.x + BCScale.S(SkinPopupWidth) + barRoom, popupTopLeft.y + BCScale.S(SkinPopupFilterHeight + SkinPopupBottomPad) + gridHeight);
             popup.Area = popupArea;
+
+            BCCenterSkinFilter(self, barRoom / 2f);
+            BCUpdateSkinBar(grid);
+            popup.VisibilityChange -= BCOnSkinPopupShown;
+            popup.VisibilityChange += BCOnSkinPopupShown;
+        }
+
+        // The All / EA / CC buttons stay in the middle of the popup.
+        private static void BCCenterSkinFilter(CASBasics self, float shift)
+        {
+            bool read = !ReferenceEquals(sSkinFilterLeftPanel, self);
+            for (int i = 0; i < SkinFilterButtonIDs.Length; i++)
+            {
+                WindowBase button = self.GetChildByID(SkinFilterButtonIDs[i], true);
+                if (button == null)
+                {
+                    continue;
+                }
+                Vector2 position = button.Position;
+                if (read)
+                {
+                    sSkinFilterLeft[i] = position.x;
+                }
+                button.Position = new Vector2(sSkinFilterLeft[i] + shift, position.y);
+            }
+            sSkinFilterLeftPanel = self;
+        }
+
+        // The game shows the bar when the grid holds more rows than it shows. Asked again when
+        // the popup's size changes and when it opens: the tones are added while it is hidden.
+        private static void BCUpdateSkinBar(ItemGrid grid)
+        {
+            if (grid != null && UpdateScrollbarMethod != null)
+            {
+                UpdateScrollbarMethod.Invoke(grid, null);
+            }
+        }
+
+        private static void BCOnSkinPopupShown(WindowBase sender, UIVisibilityChangeEventArgs eventArgs)
+        {
+            try
+            {
+                if (sender != null && sender.Visible)
+                {
+                    BCUpdateSkinBar(sender.GetChildByID(SkinToneGridID, true) as ItemGrid);
+                }
+            }
+            catch (Exception bcError)
+            {
+                BetterCASLog.Error("BetterCASBasics.BCOnSkinPopupShown", bcError);
+            }
         }
 
         // ================================================================ panel height + sections
