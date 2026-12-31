@@ -495,9 +495,14 @@ namespace BetterCAS
         private const float SkinPopupBottomPad = 12f;      // room under the last row (EA's 8 left the last row on the frame)
         private const float SkinPopupWidth = 270f;         // popup and grid as the layout has them
         private const float SkinGridWidth = 254f;
-        private const float SkinBarRoom = 30f;             // the grid's own scroll bar (24 px), right of the cells
+        private const float SkinBarRoom = 36f;             // the grid's own scroll bar (24 px), right of the cells; the popup's frame ends 10 px before its edge
         private const float SkinBarGap = 3f;               // from the cells' area (the game puts the bar 2 px inside it)
-        private const uint SkinBarOffAlpha = 0x66000000U;   // as the pictures that are off (BetterCASOutfitCopy)
+        private const float SkinBarWidth = 24f;
+        private const float SkinBarTop = 2f;               // from the cells' top and bottom: inside the popup's frame
+        private const float SkinBarBottom = 5f;
+        private const float SkinBarArrow = 21f;
+        private const string SkinBarOffLayout = "BetterCASScrollBarOff";   // the pale bar, made of the game's pictures
+        private const uint SkinBarOffID = 0x0BCA5170U;     // + 1 up arrow, + 2 track, + 3 down arrow
         private const int SkinColumns = 6;
 
         private const uint PronounHeButtonID = 0x0BCA5101;
@@ -550,8 +555,7 @@ namespace BetterCAS
         private static CASBasics sSkinFilterPanel;
 
         // Every tone listed by the last fill, whatever the filter: the popup keeps one width.
-        private static WindowBase sSkinBar;          // the bar whose own shade is known
-        private static Color sSkinBarShade;
+        private static bool sSkinBarOffFailed;       // no pale bar in this package: nothing is shown instead
 
         private static readonly MethodInfo UpdateScrollbarMethod = typeof(ItemGrid).GetMethod("UpdateScrollbar", InstanceFlags);
 
@@ -956,15 +960,17 @@ namespace BetterCAS
                 popupTopLeft.x + BCScale.S(SkinPopupWidth) + barRoom, popupTopLeft.y + BCScale.S(SkinPopupFilterHeight + SkinPopupBottomPad) + gridHeight);
             popup.Area = popupArea;
 
+            BCPlaceSkinBarOff(popup, gridArea);
             BCUpdateSkinBar(grid);
             popup.VisibilityChange -= BCOnSkinPopupShown;
             popup.VisibilityChange += BCOnSkinPopupShown;
         }
 
-        // The bar is always there: pale and off when every tone is already in view, lit when
-        // there are more (the game would hide it). The game's disabled bar has the same pictures
-        // as the lit one: its own shade is kept, only more transparent. Asked again when the
-        // tones or the popup's size change and when the popup opens.
+        // A bar is always there: the game's own when there are more tones than the popup shows,
+        // else a pale one that does nothing. The pale one is a copy (the game's pictures, more
+        // transparent): the game's own bar, disabled with nothing to scroll, was not drawn at
+        // all (seen in game). Asked again when the tones or the popup's size change and when
+        // the popup opens.
         private static void BCUpdateSkinBar(ItemGrid grid)
         {
             if (grid == null || UpdateScrollbarMethod == null)
@@ -978,22 +984,62 @@ namespace BetterCAS
             {
                 return;
             }
-            if (!ReferenceEquals(sSkinBar, bar))
-            {
-                sSkinBar = bar;
-                sSkinBarShade = bar.ShadeColor;
-            }
-            // As much room on its left as on its right. Placed from the cells' area each time:
-            // the bar follows that area's right edge when the grid's size changes.
+            // Room on both sides. Placed from the cells' area each time: the bar follows that
+            // area's right edge when the grid's size changes.
             WindowBase cells = bar.Parent;
             if (cells != null)
             {
-                bar.Position = new Vector2(cells.Area.Width + BCScale.S(SkinBarGap), bar.Position.y);
+                float left = cells.Area.Width + BCScale.S(SkinBarGap);
+                bar.Area = new Rect(left, BCScale.S(SkinBarTop), left + BCScale.S(SkinBarWidth), cells.Area.Height - BCScale.S(SkinBarBottom));
             }
             bool more = grid.Count > (int)grid.VisibleRows * SkinColumns;
-            bar.Visible = true;
-            bar.Enabled = more;
-            bar.ShadeColor = more ? sSkinBarShade : new Color((sSkinBarShade.ARGB & 0x00FFFFFFU) | SkinBarOffAlpha);
+            bar.Visible = more;
+            WindowBase off = grid.Parent.GetChildByID(SkinBarOffID, true);
+            if (off != null)
+            {
+                off.Visible = !more;
+            }
+        }
+
+        // The pale bar, where the game's own bar goes, at full size.
+        private static void BCPlaceSkinBarOff(Window popup, Rect gridArea)
+        {
+            WindowBase off = popup.GetChildByID(SkinBarOffID, true);
+            if (off == null && !sSkinBarOffFailed)
+            {
+                try
+                {
+                    UIManager.LoadLayoutAndAddToWindow(ResourceKey.CreateUILayoutKey(SkinBarOffLayout, 0U), popup);
+                }
+                catch (Exception bcError)
+                {
+                    BetterCASLog.Error("BetterCASBasics.BCPlaceSkinBarOff", bcError);
+                }
+                off = popup.GetChildByID(SkinBarOffID, true);
+                sSkinBarOffFailed = off == null;
+            }
+            if (off == null)
+            {
+                return;
+            }
+            float width = BCScale.S(SkinBarWidth);
+            float arrow = BCScale.S(SkinBarArrow);
+            float left = gridArea.TopLeft.x + BCScale.S(SkinColumns * 42f + 4f + SkinBarGap);   // 4: the grid's padding
+            float top = gridArea.TopLeft.y + BCScale.S(SkinBarTop);
+            float height = gridArea.Height - BCScale.S(SkinBarTop + SkinBarBottom);
+            off.Area = new Rect(left, top, left + width, top + height);
+            BCPlaceSkinBarPart(off, 1U, new Rect(0f, 0f, width, arrow));
+            BCPlaceSkinBarPart(off, 2U, new Rect(BCScale.S(2f), arrow, width - BCScale.S(2f), height - arrow));
+            BCPlaceSkinBarPart(off, 3U, new Rect(0f, height - arrow, width, height));
+        }
+
+        private static void BCPlaceSkinBarPart(WindowBase off, uint part, Rect area)
+        {
+            WindowBase window = off.GetChildByID(SkinBarOffID + part, true);
+            if (window != null)
+            {
+                window.Area = area;
+            }
         }
 
         // EA's own popup (a mod's layout without the filter buttons) has no room for the bar.

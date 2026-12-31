@@ -90,6 +90,7 @@
  {"type": "025C95B6", "group": "00000000", "instance": "CA99ACB3CE0605E3", "name": "BetterCASOutfitCategory", "file": "layouts/BetterCASOutfitCategory.xml", "compressed": true},
  {"type": "025C95B6", "group": "00000000", "instance": "54A8DC475B63AB24", "name": "BetterCASOutfitCopy", "file": "layouts/BetterCASOutfitCopy.xml"},
  {"type": "025C95B6", "group": "00000000", "instance": "1C11B3C47835F84A", "name": "BetterCASOutfitSlots", "file": "layouts/BetterCASOutfitSlots.xml", "compressed": true},
+ {"type": "025C95B6", "group": "00000000", "instance": "65E9D31B23E28FD3", "name": "BetterCASScrollBarOff", "file": "layouts/BetterCASScrollBarOff.xml"},
  {"type": "025C95B6", "group": "00000000", "instance": "EB1FCF626D3BE945", "name": "BetterCASSliderSearch", "file": "layouts/BetterCASSliderSearch.xml"},
  {"type": "025C95B6", "group": "00000000", "instance": "D277BA1A626EC87A", "name": "BetterCASSliderTools", "file": "layouts/BetterCASSliderTools.xml", "compressed": true},
  {"type": "025C95B6", "group": "00000000", "instance": "B26C5703599247AC", "name": "BetterCASSwatchesPopup", "file": "layouts/BetterCASSwatchesPopup.xml", "compressed": true},
