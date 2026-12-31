@@ -18,6 +18,7 @@ import os
 import re
 import struct
 import sys
+from xml.etree import ElementTree
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 RESOURCES = os.path.join(ROOT, 'resources')
@@ -26,6 +27,7 @@ DLL = os.path.join(ROOT, 'src', 'bin', 'BetterCAS.dll')
 NAME_MAP = 0x0166038C
 STRINGS = 0x220557DA
 SCRIPT = 0x073FAA07
+LAYOUT = 0x025C95B6
 STAMP_KEY = 'BetterCAS/Package:Stamp'
 
 
@@ -112,6 +114,15 @@ def write_package(path, entries):
         f.write(out)
 
 
+def check_counts(path, data):
+    """Every list of a layout says how many elements it has. With a wrong number the game
+    drops the whole layout, without an error (2.2.1 test 12: the Attraction row was gone)."""
+    for element in ElementTree.fromstring(data).iter():
+        said = element.get('count')
+        if said is not None and int(said) != len(element):
+            raise SystemExit('%s: "%s" says %s elements and has %d' % (path, element.get('name'), said, len(element)))
+
+
 def main():
     target = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'BetterCAS.package')
     if not os.path.exists(DLL):
@@ -129,6 +140,8 @@ def main():
             data = script_resource(bytes.fromhex(item['script_header']), read(DLL))
         else:
             data = read(os.path.join(RESOURCES, item['file']))
+            if kind == LAYOUT:
+                check_counts(item['file'], data)
         if item.get('name'):
             names[instance] = item['name']
         entries.append((kind, group, instance, data, item.get('compressed', False)))
