@@ -552,12 +552,9 @@ namespace BetterCAS
         private static WindowBase sSkinBar;          // the bar whose own shade is known
         private static Color sSkinBarShade;
 
-        private static readonly uint[] SkinFilterButtonIDs = new uint[] { SkinFilterAllButtonID, SkinFilterEAButtonID, SkinFilterCCButtonID };
         private static readonly MethodInfo UpdateScrollbarMethod = typeof(ItemGrid).GetMethod("UpdateScrollbar", InstanceFlags);
 
         // The filter buttons' own places, and the panel they were read from.
-        private static readonly float[] sSkinFilterLeft = new float[3];
-        private static CASBasics sSkinFilterLeftPanel;
 
         // Panels whose Pronoun / Attraction / Pregnancy buttons are wired.
         private static CASBasics sWiredPanel;
@@ -926,6 +923,7 @@ namespace BetterCAS
         // The popup shows as many rows (3 to 7) as fit above the bottom of the screen. It is
         // wider than the cells for the grid's own scroll bar: the game draws it right of them,
         // where the popup had no room, and only the mouse wheel reached the other tones.
+        // The All / EA / CC buttons stay where the layout has them, centred over the cells.
         private static void BCFitSkinTonePopup(CASBasics self)
         {
             Window popup = self.GetChildByID(SkinTonePopupID, true) as Window;
@@ -957,31 +955,9 @@ namespace BetterCAS
                 popupTopLeft.x + BCScale.S(SkinPopupWidth) + barRoom, popupTopLeft.y + BCScale.S(SkinPopupFilterHeight + SkinPopupBottomPad) + gridHeight);
             popup.Area = popupArea;
 
-            BCCenterSkinFilter(self, barRoom / 2f);
             BCUpdateSkinBar(grid);
             popup.VisibilityChange -= BCOnSkinPopupShown;
             popup.VisibilityChange += BCOnSkinPopupShown;
-        }
-
-        // The All / EA / CC buttons stay in the middle of the popup.
-        private static void BCCenterSkinFilter(CASBasics self, float shift)
-        {
-            bool read = !ReferenceEquals(sSkinFilterLeftPanel, self);
-            for (int i = 0; i < SkinFilterButtonIDs.Length; i++)
-            {
-                WindowBase button = self.GetChildByID(SkinFilterButtonIDs[i], true);
-                if (button == null)
-                {
-                    continue;
-                }
-                Vector2 position = button.Position;
-                if (read)
-                {
-                    sSkinFilterLeft[i] = position.x;
-                }
-                button.Position = new Vector2(sSkinFilterLeft[i] + shift, position.y);
-            }
-            sSkinFilterLeftPanel = self;
         }
 
         // The bar is always there: pale and off when every tone is already in view, lit when
