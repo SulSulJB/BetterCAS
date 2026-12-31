@@ -39,7 +39,7 @@ namespace BetterCAS
     internal static class BetterCASReport
     {
         // Changed by hand for each test build.
-        internal const string BuildStamp = "2.2.1 test 7 (2026-12-31)";
+        internal const string BuildStamp = "2.2.1 test 8 (2026-12-31)";
 
         // Test builds: the tooltip of the BetterCAS menu button also says which script
         // (BuildStamp) and which package (its "BetterCAS/Package:Stamp" text) the game

@@ -496,6 +496,7 @@ namespace BetterCAS
         private const float SkinPopupWidth = 270f;         // popup and grid as the layout has them
         private const float SkinGridWidth = 254f;
         private const float SkinBarRoom = 24f;             // the grid's own scroll bar, right of the cells
+        private const uint SkinBarOffAlpha = 0x66000000U;   // as the pictures that are off (BetterCASOutfitCopy)
         private const int SkinColumns = 6;
 
         private const uint PronounHeButtonID = 0x0BCA5101;
@@ -548,7 +549,8 @@ namespace BetterCAS
         private static CASBasics sSkinFilterPanel;
 
         // Every tone listed by the last fill, whatever the filter: the popup keeps one width.
-        private static int sSkinToneCount;
+        private static WindowBase sSkinBar;          // the bar whose own shade is known
+        private static Color sSkinBarShade;
 
         private static readonly uint[] SkinFilterButtonIDs = new uint[] { SkinFilterAllButtonID, SkinFilterEAButtonID, SkinFilterCCButtonID };
         private static readonly MethodInfo UpdateScrollbarMethod = typeof(ItemGrid).GetMethod("UpdateScrollbar", InstanceFlags);
@@ -784,8 +786,6 @@ namespace BetterCAS
                 }
             }
 
-            sSkinToneCount = entries.Count;
-
             int filter = sSkinFilter;
             try
             {
@@ -808,6 +808,7 @@ namespace BetterCAS
                     grid.AddItem(new ItemGridCellItem(cell, entry.Ramp));
                 }
             }
+            BCUpdateSkinBar(grid);   // each AddItem let the game hide the bar
         }
 
         // One cell of the popup, as EA makes it (CASBasics.PopulateGrid): the tone's colour
@@ -922,10 +923,9 @@ namespace BetterCAS
             }
         }
 
-        // The popup shows as many rows (3 to 7) as fit above the bottom of the screen. When
-        // there are more tones than that, it is made wider for the grid's own scroll bar: the
-        // game draws it right of the cells, where the popup had no room, and only the mouse
-        // wheel reached the other tones.
+        // The popup shows as many rows (3 to 7) as fit above the bottom of the screen. It is
+        // wider than the cells for the grid's own scroll bar: the game draws it right of them,
+        // where the popup had no room, and only the mouse wheel reached the other tones.
         private static void BCFitSkinTonePopup(CASBasics self)
         {
             Window popup = self.GetChildByID(SkinTonePopupID, true) as Window;
@@ -942,7 +942,7 @@ namespace BetterCAS
 
             // 42 px per row: the whole last row is inside the grid (it used to be 4 px short).
             float gridHeight = BCScale.S(rows * 42f);
-            float barRoom = sSkinToneCount > rows * SkinColumns ? BCScale.S(SkinBarRoom) : 0f;
+            float barRoom = BCScale.S(SkinBarRoom);
             Rect gridArea = grid.Area;
             gridArea.Set(gridArea.TopLeft.x, BCScale.S(SkinPopupFilterHeight),
                 gridArea.TopLeft.x + BCScale.S(SkinGridWidth) + barRoom, BCScale.S(SkinPopupFilterHeight) + gridHeight);
@@ -984,21 +984,46 @@ namespace BetterCAS
             sSkinFilterLeftPanel = self;
         }
 
-        // The game shows the bar when the grid holds more rows than it shows. Asked again when
-        // the popup's size changes and when it opens: the tones are added while it is hidden.
+        // The bar is always there: pale and off when every tone is already in view, lit when
+        // there are more (the game would hide it). The game's disabled bar has the same pictures
+        // as the lit one: its own shade is kept, only more transparent. Asked again when the
+        // tones or the popup's size change and when the popup opens.
         private static void BCUpdateSkinBar(ItemGrid grid)
         {
-            if (grid != null && UpdateScrollbarMethod != null)
+            if (grid == null || UpdateScrollbarMethod == null)
             {
-                UpdateScrollbarMethod.Invoke(grid, null);
+                return;
             }
+            UpdateScrollbarMethod.Invoke(grid, null);
+
+            WindowBase bar = grid.VScrollbar;
+            if (bar == null || BCSkinPopupIsEA(grid))
+            {
+                return;
+            }
+            if (!ReferenceEquals(sSkinBar, bar))
+            {
+                sSkinBar = bar;
+                sSkinBarShade = bar.ShadeColor;
+            }
+            bool more = grid.Count > (int)grid.VisibleRows * SkinColumns;
+            bar.Visible = true;
+            bar.Enabled = more;
+            bar.ShadeColor = more ? sSkinBarShade : new Color((sSkinBarShade.ARGB & 0x00FFFFFFU) | SkinBarOffAlpha);
+        }
+
+        // EA's own popup (a mod's layout without the filter buttons) has no room for the bar.
+        private static bool BCSkinPopupIsEA(ItemGrid grid)
+        {
+            WindowBase popup = grid.Parent;
+            return popup == null || popup.GetChildByID(SkinFilterAllButtonID, true) == null;
         }
 
         private static void BCOnSkinPopupShown(WindowBase sender, UIVisibilityChangeEventArgs eventArgs)
         {
             try
             {
-                if (sender != null && sender.Visible)
+                if (sender != null)
                 {
                     BCUpdateSkinBar(sender.GetChildByID(SkinToneGridID, true) as ItemGrid);
                 }
