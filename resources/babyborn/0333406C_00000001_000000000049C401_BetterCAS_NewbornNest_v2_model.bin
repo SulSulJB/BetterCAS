@@ -1,0 +1,74 @@
+<preset>
+  <complate name="ObjectRgbaMask" reskey="key:0333406C:00000000:6C320A2F418A30C6">
+    <value key="assetRoot" value="X:" />
+    <value key="daeFileName" value="BetterCAS_NewbornNest_v2" />
+    <value key="age" value="A" />
+    <value key="gender" value="M" />
+    <value key="species" value="H" />
+    <value key="bodyType" value="Face" />
+    <value key="partType" value="Face" />
+    <value key="filename" value="ObjectRgbaMask" />
+    <value key="Overlay" value="key:00B2D882:00000000:75F8F21E0F143CAC" />
+    <value key="Mask" value="key:00B2D882:00000000:A7599BB2C91BD0DC" />
+    <value key="MaskHeight" value="-1" />
+    <value key="MaskWidth" value="-1" />
+    <value key="Multiplier" value="key:00B2D882:00000000:1435228BB21E1EC9" />
+    <value key="Specular" value="key:00B2D882:00000000:1435228BB21E1ED7" />
+    <value key="Stencil A" value="key:00B2D882:00000000:75F8F21E0F143CAC" />
+    <value key="Stencil B" value="key:00B2D882:00000000:75F8F21E0F143CAC" />
+    <value key="Stencil C" value="key:00B2D882:00000000:75F8F21E0F143CAC" />
+    <value key="Stencil D" value="key:00B2D882:00000000:75F8F21E0F143CAC" />
+    <value key="Pattern A" value="Materials\Miscellaneous\solidColor_1" />
+    <value key="Pattern A Tiling" value="4.0000,4.0000" />
+    <value key="Pattern B" value="Materials\Miscellaneous\solidColor_1" />
+    <value key="Pattern B Tiling" value="4.0000,4.0000" />
+    <value key="Pattern C" value="Materials\Miscellaneous\solidColor_1" />
+    <value key="Pattern C Tiling" value="4.0000,4.0000" />
+    <value key="Pattern D" value="Materials\Miscellaneous\solidColor_1" />
+    <value key="Pattern D Tiling" value="4.0000,4.0000" />
+    <value key="Stencil A Tiling" value="1.0000,1.0000" />
+    <value key="Stencil B Tiling" value="1.0000,1.0000" />
+    <value key="Stencil C Tiling" value="1.0000,1.0000" />
+    <value key="Stencil D Tiling" value="1.0000,1.0000" />
+    <value key="Pattern A Rotation" value="0.0000" />
+    <value key="Pattern B Rotation" value="0.0000" />
+    <value key="Pattern C Rotation" value="0.0000" />
+    <value key="Pattern D Rotation" value="0.0000" />
+    <value key="Stencil A Rotation" value="0.0000" />
+    <value key="Stencil B Rotation" value="0.0000" />
+    <value key="Stencil C Rotation" value="0.0000" />
+    <value key="Stencil D Rotation" value="0.0000" />
+    <value key="Pattern A Linked" value="false" />
+    <value key="Pattern B Linked" value="false" />
+    <value key="Pattern C Linked" value="false" />
+    <value key="Pattern D Linked" value="false" />
+    <value key="Pattern A Enabled" value="true" />
+    <value key="Pattern B Enabled" value="true" />
+    <value key="Pattern C Enabled" value="true" />
+    <value key="Pattern D Enabled" value="true" />
+    <value key="Stencil A Enabled" value="true" />
+    <value key="Stencil B Enabled" value="true" />
+    <value key="Stencil C Enabled" value="true" />
+    <value key="Stencil D Enabled" value="true" />
+    <pattern name="solidColor_1" reskey="key:0333406C:00000000:71D5EFB6C391BC17" variable="Pattern A">
+      <value key="assetRoot" value="X:" />
+      <value key="filename" value="Materials\Miscellaneous\solidColor_1" />
+      <value key="Color" value="0.9412,0.9020,0.8314,1.0000" />
+    </pattern>
+    <pattern name="solidColor_1" reskey="key:0333406C:00000000:71D5EFB6C391BC17" variable="Pattern B">
+      <value key="assetRoot" value="X:" />
+      <value key="filename" value="Materials\Miscellaneous\solidColor_1" />
+      <value key="Color" value="0.8510,0.7647,0.6549,1.0000" />
+    </pattern>
+    <pattern name="solidColor_1" reskey="key:0333406C:00000000:71D5EFB6C391BC17" variable="Pattern C">
+      <value key="assetRoot" value="X:" />
+      <value key="filename" value="Materials\Miscellaneous\solidColor_1" />
+      <value key="Color" value="0.9412,0.9020,0.8314,1.0000" />
+    </pattern>
+    <pattern name="solidColor_1" reskey="key:0333406C:00000000:71D5EFB6C391BC17" variable="Pattern D">
+      <value key="assetRoot" value="X:" />
+      <value key="filename" value="Materials\Miscellaneous\solidColor_1" />
+      <value key="Color" value="0.9412,0.9020,0.8314,1.0000" />
+    </pattern>
+  </complate>
+</preset>

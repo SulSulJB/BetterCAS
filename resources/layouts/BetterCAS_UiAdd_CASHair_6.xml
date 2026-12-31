@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graph class="Layout" type="Layout">
+  <object cls="Window" clsid="0x4ec1b8d8" id="0x00000001">
+    <prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002002" />
+    <prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0BCA2101" />
+    <prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+    <prop name="Area" propid="0xeec1b005" type="rectf" value="54,577,476,578" />
+    <prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff33466c" />
+    <prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+    <prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+    <prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+    <prop name="Comment" propid="Comment" type="string" value="BetterCAS cover original Hair divider" />
+  </object>
+</graph>

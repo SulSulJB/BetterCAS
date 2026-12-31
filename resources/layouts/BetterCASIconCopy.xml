@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graph class="Layout" type="Layout">
+  <object cls="Window" clsid="0x4ec1b8d8" id="0x00000001">
+    <prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002012"/>
+    <prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0BCA2730"/>
+    <prop name="CommandID" propid="0xeec1b002" type="uint32" value="0"/>
+    <prop name="Area" propid="0xeec1b005" type="rectf" value="0,0,32,32"/>
+    <prop name="FillColor" propid="0xeec1b006" type="uint32" value="0x00000000"/>
+    <prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff"/>
+    <prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0"/>
+    <prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1"/>
+    <prop name="Comment" propid="Comment" type="string" value="BetterCAS: the copies of the game's icons in the theme's colours (BetterCASGameIcons.cs), one window per anchoring of the buttons they go over"/>
+    <prop name="Children" propid="0xeec1b00b" type="object" count="3">
+      <object cls="Window" clsid="0x4ec1b8d8">
+        <prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002012"/>
+        <prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0BCA2731"/>
+        <prop name="CommandID" propid="0xeec1b002" type="uint32" value="0"/>
+        <prop name="Area" propid="0xeec1b005" type="rectf" value="0,0,32,32"/>
+        <prop name="FillColor" propid="0xeec1b006" type="uint32" value="0x00000000"/>
+        <prop name="FillDrawable" propid="0xeec1b007" type="object">
+          <object cls="ImageDrawable" clsid="0xcf3c4eae">
+            <prop name="Image" propid="0x4f3c4a26" type="image" key=""/>
+            <prop name="AlignmentHorizontal" propid="0x4f3c4a29" type="uint32" value="3"/>
+            <prop name="AlignmentVertical" propid="0x4f3c4a28" type="uint32" value="3"/>
+            <prop name="ImageDrawableFlags" propid="0x4f3c4a27" type="uint32" value="0x00000003"/>
+            <prop name="Tiling" propid="0x4f3c4a2a" type="uint32" value="0"/>
+            <prop name="Scale" propid="0x4f3c4a2b" type="float" value="1"/>
+          </object>
+        </prop>
+        <prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff"/>
+        <prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0"/>
+        <prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1"/>
+        <prop name="Comment" propid="Comment" type="string" value="icon copy: a button placed from the top left"/>
+      </object>
+      <object cls="Window" clsid="0x4ec1b8d8">
+        <prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002012"/>
+        <prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0BCA2732"/>
+        <prop name="CommandID" propid="0xeec1b002" type="uint32" value="0"/>
+        <prop name="Area" propid="0xeec1b005" type="rectf" value="0,0,32,32"/>
+        <prop name="FillColor" propid="0xeec1b006" type="uint32" value="0x00000000"/>
+        <prop name="FillDrawable" propid="0xeec1b007" type="object">
+          <object cls="ImageDrawable" clsid="0xcf3c4eae">
+            <prop name="Image" propid="0x4f3c4a26" type="image" key=""/>
+            <prop name="AlignmentHorizontal" propid="0x4f3c4a29" type="uint32" value="3"/>
+            <prop name="AlignmentVertical" propid="0x4f3c4a28" type="uint32" value="3"/>
+            <prop name="ImageDrawableFlags" propid="0x4f3c4a27" type="uint32" value="0x00000003"/>
+            <prop name="Tiling" propid="0x4f3c4a2a" type="uint32" value="0"/>
+            <prop name="Scale" propid="0x4f3c4a2b" type="float" value="1"/>
+          </object>
+        </prop>
+        <prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff"/>
+        <prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0"/>
+        <prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1"/>
+        <prop name="Comment" propid="Comment" type="string" value="icon copy: a button anchored to the bottom of its panel (SimpleLayout 2)"/>
+        <prop name="WinProcs" propid="0xeec1b00c" type="object" count="1">
+          <object cls="SimpleLayout" clsid="0x2f418d72">
+            <prop name="Anchor" propid="0x0f3d0000" type="uint8" value="2"/>
+          </object>
+        </prop>
+      </object>
+      <object cls="Window" clsid="0x4ec1b8d8">
+        <prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002012"/>
+        <prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0BCA2738"/>
+        <prop name="CommandID" propid="0xeec1b002" type="uint32" value="0"/>
+        <prop name="Area" propid="0xeec1b005" type="rectf" value="0,0,32,32"/>
+        <prop name="FillColor" propid="0xeec1b006" type="uint32" value="0x00000000"/>
+        <prop name="FillDrawable" propid="0xeec1b007" type="object">
+          <object cls="ImageDrawable" clsid="0xcf3c4eae">
+            <prop name="Image" propid="0x4f3c4a26" type="image" key=""/>
+            <prop name="AlignmentHorizontal" propid="0x4f3c4a29" type="uint32" value="3"/>
+            <prop name="AlignmentVertical" propid="0x4f3c4a28" type="uint32" value="3"/>
+            <prop name="ImageDrawableFlags" propid="0x4f3c4a27" type="uint32" value="0x00000003"/>
+            <prop name="Tiling" propid="0x4f3c4a2a" type="uint32" value="0"/>
+            <prop name="Scale" propid="0x4f3c4a2b" type="float" value="1"/>
+          </object>
+        </prop>
+        <prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff"/>
+        <prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0"/>
+        <prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1"/>
+        <prop name="Comment" propid="Comment" type="string" value="icon copy: a button anchored to the right of its panel (SimpleLayout 8)"/>
+        <prop name="WinProcs" propid="0xeec1b00c" type="object" count="1">
+          <object cls="SimpleLayout" clsid="0x2f418d72">
+            <prop name="Anchor" propid="0x0f3d0000" type="uint8" value="8"/>
+          </object>
+        </prop>
+      </object>
+    </prop>
+  </object>
+</graph>

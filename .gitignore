@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+*.package
+
+# The game's DLLs and MonoPatcher: never in this repository
+src/References/
+
+# Editors and caches
+.vs/
+.vscode/
+.claude/
+*.user
+__pycache__/
+*.zip

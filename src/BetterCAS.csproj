@@ -1,0 +1,177 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1755F61A-B422-4966-B86B-97E8FA3A1E0E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BetterCAS</RootNamespace>
+    <AssemblyName>BetterCAS</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <LangVersion>7.3</LangVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <!-- One output folder, whatever the configuration: the DLL to import is always bin\BetterCAS.dll. -->
+    <OutputPath>bin\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- The game's DLLs and MonoPatcher.dll: copy them into the References folder next to this file. -->
+    <Reference Include="MonoPatcher">
+      <HintPath>References\MonoPatcher.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SimIFace">
+      <HintPath>References\SimIFace.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sims3GameplayObjects">
+      <HintPath>References\Sims3GameplayObjects.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sims3GameplaySystems">
+      <HintPath>References\Sims3GameplaySystems.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sims3Metadata">
+      <HintPath>References\Sims3Metadata.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sims3StoreObjects">
+      <HintPath>References\Sims3StoreObjects.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UI">
+      <HintPath>References\UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Entry point and shared code -->
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="MainClass.cs" />
+    <Compile Include="BetterCASCommon.cs" />
+    <Compile Include="BetterCASCall.cs" />
+    <Compile Include="BetterCASHairColors.cs" />
+    <Compile Include="BetterCASBeardPages.cs" />
+    <Compile Include="BetterCASTileReuse.cs" />
+    <Compile Include="BetterCASTabLeave.cs" />
+    <Compile Include="BetterCASCareerOutfit.cs" />
+    <Compile Include="BetterCASIdle.cs" />
+    <Compile Include="BetterCASLightIcons.cs" />
+    <Compile Include="BetterCASOwnBadge.cs" />
+    <Compile Include="BetterCASTwinStyle.cs" />
+    <Compile Include="BetterCASMemory.cs" />
+    <Compile Include="BetterCASMessages.cs" />
+    <Compile Include="BetterCASWheelPaging.cs" />
+    <Compile Include="BetterCASWorkClothes.cs" />
+    <Compile Include="BetterCASAllClothes.cs" />
+    <Compile Include="BetterCASMaternity.cs" />
+    <Compile Include="BetterCASReport.cs" />
+
+    <!-- Name, age and gender screen -->
+    <Compile Include="BetterCASBasics.cs" />
+    <Compile Include="BetterCASBabyAge.cs" />
+    <Compile Include="BetterCASBabyCamera.cs" />
+    <Compile Include="BetterCASBabyLog.cs" />
+    <Compile Include="BetterCASBabyOutfit.cs" />
+    <Compile Include="BetterCASBabyPoseData.cs" />
+    <Compile Include="BetterCASBabyPanels.cs" />
+    <Compile Include="BetterCASBabyNest.cs" />
+    <Compile Include="BetterCASBabyScene.cs" />
+    <Compile Include="BetterCASOccultExtras.cs" />
+    <Compile Include="BetterCASOccultWorld.cs" />
+    <Compile Include="BetterCASAlienVoice.cs" />
+    <Compile Include="BetterCASMermaidOutfits.cs" />
+    <Compile Include="BetterCASPregnancyGuard.cs" />
+    <Compile Include="BetterCASMermaidScales.cs" />
+    <Compile Include="BetterCASBodySliders.cs" />
+    <Compile Include="BetterCASPanelScale.cs" />
+
+    <!-- Clothing -->
+    <Compile Include="CASClothingCategoryPatch.cs" />
+    <Compile Include="BetterCASMultiAccessory.cs" />
+    <Compile Include="BetterCASAllAges.cs" />
+    <Compile Include="BetterCASAllAgesKeep.cs" />
+    <Compile Include="BetterCASOutfitCategory.cs" />
+    <Compile Include="BetterCASOutfitCopy.cs" />
+    <Compile Include="BetterCASOutfitSlots.cs" />
+    <Compile Include="BetterCASBorrow.cs" />
+    <Compile Include="BetterCASThemeGap.cs" />
+    <Compile Include="BetterCASThemeText.cs" />
+    <Compile Include="BetterCASOwnIcons.cs" />
+    <Compile Include="BetterCASIconColors.cs" />
+    <Compile Include="BetterCASGameIcons.cs" />
+    <Compile Include="BetterCASSwatches.cs" />
+    <Compile Include="BetterCASCastHoverPreview.cs" />
+    <Compile Include="BetterCASPetCatalog.cs" />
+
+    <!-- Hair -->
+    <Compile Include="CASHair.cs" />
+    <Compile Include="CASBeardBodyHairCustomFilterBridge.cs" />
+
+    <!-- Makeup -->
+    <Compile Include="CASMakeup.cs" />
+    <Compile Include="BetterCASMakeupOutfit.cs" />
+    <Compile Include="BetterCASMakeupWorn.cs" />
+    <Compile Include="BetterCASMultiMakeup.cs" />
+    <Compile Include="BetterCASMakeover.cs" />
+
+    <!-- Face and eyebrows -->
+    <Compile Include="BetterCASFacePanels.cs" />
+    <Compile Include="BetterCASCameraPan.cs" />
+    <Compile Include="BetterCASSettings.cs" />
+    <Compile Include="BetterCASSliders.cs" />
+    <Compile Include="BetterCASSliderTools.cs" />
+    <Compile Include="BetterCASSliderSearch.cs" />
+
+    <!-- Hide list -->
+    <Compile Include="BetterCASHideList.cs" />
+    <Compile Include="BetterCASHideListCornerButton.cs" />
+    <Compile Include="BetterCASHideListData.cs" />
+    <Compile Include="BetterCASHideListExport.cs" />
+    <Compile Include="BetterCASHidePacks.cs" />
+    <Compile Include="BetterCASOptions.cs" />
+    <Compile Include="BetterCASFavorites.cs" />
+    <Compile Include="BetterCASFavoritesWindow.cs" />
+    <Compile Include="BetterCASPackBadges.cs" />
+    <Compile Include="CASTattooHideList.cs" />
+    <Compile Include="QuickRemove.cs" />
+
+    <!-- Edit Sim, guide, gameplay, loading -->
+    <Compile Include="BetterCASEditSim.cs" />
+    <Compile Include="BetterCASEditFamily.cs" />
+    <Compile Include="BetterCASOccultCheck.cs" />
+    <Compile Include="BetterCASEditUniform.cs" />
+    <Compile Include="BetterCASEditSimAge.cs" />
+    <Compile Include="BetterCASPregnantEdit.cs" />
+    <Compile Include="BetterCASGuide.cs" />
+    <Compile Include="BetterCASSimProfile.cs" />
+    <Compile Include="BetterCASMasterController.cs" />
+    <Compile Include="BetterCASTs3Fixes.cs" />
+    <Compile Include="BetterCASIdentityGameplay.cs" />
+    <Compile Include="BetterCASIdentitySession.cs" />
+    <Compile Include="BetterCASLoadScreenWarmup.cs" />
+    <Compile Include="BetterCASLoadSimPaging.cs" />
+    <Compile Include="BetterCASStyle.cs" />
+    <Compile Include="BetterCASUiDelta.cs" />
+    <Compile Include="BetterCASUiDeltaData.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,1460 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<graph class="Layout" type="Layout">
+<object cls="Window" clsid="0x4ec1b8d8" id="0x00000001">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x00000000" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="0,0,142,167" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0x00000000" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="CAS Swatches popup" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="1">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA50001" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="0,0,142,167" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0x00000000" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="panel" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="33">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA53000" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="10,10,32,32" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="save the worn design as a new swatch" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA53001" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="10,5,12,17" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff2f4f7f" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA53002" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="5,10,17,12" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff2f4f7f" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA53003" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffffffff" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51000" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="10,10,32,32" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 0" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52000" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52001" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52002" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51001" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="35,10,57,32" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 1" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52004" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52005" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52006" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51002" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="60,10,82,32" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 2" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52008" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52009" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5200A" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51003" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="85,10,107,32" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 3" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5200C" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5200D" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5200E" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51004" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="110,10,132,32" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 4" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52010" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52011" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52012" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51005" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="10,35,32,57" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 5" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52014" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52015" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52016" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51006" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="35,35,57,57" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 6" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52018" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52019" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5201A" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51007" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="60,35,82,57" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 7" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5201C" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5201D" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5201E" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51008" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="85,35,107,57" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 8" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52020" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52021" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52022" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51009" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="110,35,132,57" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 9" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52024" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52025" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52026" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5100A" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="10,60,32,82" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 10" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52028" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52029" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5202A" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5100B" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="35,60,57,82" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 11" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5202C" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5202D" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5202E" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5100C" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="60,60,82,82" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 12" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52030" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52031" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52032" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5100D" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="85,60,107,82" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 13" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52034" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52035" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52036" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5100E" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="110,60,132,82" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 14" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52038" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52039" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5203A" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5100F" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="10,85,32,107" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 15" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5203C" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5203D" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5203E" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51010" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="35,85,57,107" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 16" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52040" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52041" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52042" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51011" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="60,85,82,107" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 17" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52044" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52045" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52046" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51012" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="85,85,107,107" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 18" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52048" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52049" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5204A" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51013" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="110,85,132,107" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 19" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5204C" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5204D" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5204E" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51014" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="10,110,32,132" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 20" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52050" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52051" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52052" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51015" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="35,110,57,132" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 21" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52054" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52055" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52056" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51016" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="60,110,82,132" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 22" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52058" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52059" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5205A" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51017" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="85,110,107,132" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 23" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5205C" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5205D" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5205E" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51018" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="110,110,132,132" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 24" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52060" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52061" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52062" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA51019" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="10,135,32,157" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 25" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52064" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52065" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52066" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5101A" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="35,135,57,157" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 26" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52068" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52069" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5206A" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5101B" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="60,135,82,157" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 27" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5206C" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5206D" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5206E" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5101C" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="85,135,107,157" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 28" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52070" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52071" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52072" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA5101D" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="110,135,132,157" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xff6391c1" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="swatch 29" />
+<prop name="Children" propid="0xeec1b00b" type="object" count="3">
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52074" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52075" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA52076" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="2,2,20,20" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0xffaaaaaa" />
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+</object>
+</prop>
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA50002" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="0,0,142,167" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0x00000000" />
+<prop name="FillDrawable" propid="0xeec1b007" type="object">
+              <object cls="StdDrawable" clsid="0xb03c196f">
+                <prop name="Image" propid="0x0f3ac75e" type="image" count="8">
+                  <value type="image" key="2f7d0004:00000000:ef88dbcf3fb6bdcc" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                </prop>
+                <prop name="DrawMask" propid="0x0f3c000f" type="image" count="8">
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                </prop>
+                <prop name="HitMask" propid="0x0f3c000d" type="hitmask" />
+                <prop name="ScaleType" propid="0xef3c000a" type="uint32" value="2" />
+                <prop name="ScaleFactor" propid="0xef3c000b" type="pointf" value="1,1" />
+                <prop name="ScaleArea" propid="0xef3c000c" type="struct">
+                  <struct cls="Borders" clsid="Borders">
+                    <prop name="Left" propid="1" type="float" value="0.333333343" />
+                    <prop name="Top" propid="2" type="float" value="0.333333343" />
+                    <prop name="Right" propid="3" type="float" value="0.333333343" />
+                    <prop name="Bottom" propid="4" type="float" value="0.333333343" />
+                  </struct>
+                </prop>
+                <prop name="GlowType" propid="0x0f3c0010" type="uint32" value="2" />
+                <prop name="GlowScale" propid="0x0f3c0012" type="pointf" value="1.33333,1.33333" />
+                <prop name="GlowColor" propid="0x0f3c0013" type="uint32" value="0xffffffff" />
+              </object>
+            </prop>
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="clothing row panel art" />
+</object>
+<object cls="Window" clsid="0x4ec1b8d8">
+<prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002013" />
+<prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0CA50003" />
+<prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+<prop name="Area" propid="0xeec1b005" type="rectf" value="0,0,142,167" />
+<prop name="FillColor" propid="0xeec1b006" type="uint32" value="0x00000000" />
+<prop name="FillDrawable" propid="0xeec1b007" type="object">
+              <object cls="StdDrawable" clsid="0xb03c196f">
+                <prop name="Image" propid="0x0f3ac75e" type="image" count="8">
+                  <value type="image" key="2f7d0004:00000000:ef88dbcf3fb6bdcc" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                </prop>
+                <prop name="DrawMask" propid="0x0f3c000f" type="image" count="8">
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                  <value type="image" key="" />
+                </prop>
+                <prop name="HitMask" propid="0x0f3c000d" type="hitmask" />
+                <prop name="ScaleType" propid="0xef3c000a" type="uint32" value="2" />
+                <prop name="ScaleFactor" propid="0xef3c000b" type="pointf" value="1,1" />
+                <prop name="ScaleArea" propid="0xef3c000c" type="struct">
+                  <struct cls="Borders" clsid="Borders">
+                    <prop name="Left" propid="1" type="float" value="0.333333343" />
+                    <prop name="Top" propid="2" type="float" value="0.333333343" />
+                    <prop name="Right" propid="3" type="float" value="0.333333343" />
+                    <prop name="Bottom" propid="4" type="float" value="0.333333343" />
+                  </struct>
+                </prop>
+                <prop name="GlowType" propid="0x0f3c0010" type="uint32" value="2" />
+                <prop name="GlowScale" propid="0x0f3c0012" type="pointf" value="1.33333,1.33333" />
+                <prop name="GlowColor" propid="0x0f3c0013" type="uint32" value="0xffffffff" />
+              </object>
+            </prop>
+<prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+<prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+<prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="1" />
+<prop name="Comment" propid="Comment" type="string" value="clothing row panel art" />
+</object>
+</prop>
+</object>
+</prop>
+</object>
+</graph>

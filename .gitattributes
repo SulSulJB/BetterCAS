@@ -1,0 +1,5 @@
+# Files that go into the package exactly as they are: no change of line ends.
+resources/layouts/** -text
+resources/camera/** -text
+resources/babyborn/** binary
+*.png binary
