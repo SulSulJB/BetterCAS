@@ -90,7 +90,7 @@ The code is public, but please ask first: no modified version may be shared, and
 ## Credits
 
 - Better CAS is made by SulSulJB (Jojobou).
-- The color swatches come from the CAS Swatches mod, made by DuskCat24.
+- The color swatches come from the CAS Swatches mod, made by DuskCat24 and included with their permission.
 - MonoPatcher is made by LazyDuchess. It is required and not included.
 - Thank you to the players who test the mod and report bugs.
 

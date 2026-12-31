@@ -14,7 +14,7 @@ The source of Better CAS is public so that everyone can read it, learn from it a
 - before you reuse its code, windows, pictures, texts or Babyborn files in another mod.
 
 **Not covered by this license:**
-- the color swatches code in `src/BetterCASSwatches.cs` comes from the CAS Swatches mod and belongs to its author, DuskCat24: ask DuskCat24;
+- the color swatches code in `src/BetterCASSwatches.cs` comes from the CAS Swatches mod and belongs to its author, DuskCat24. It is included here with their permission: to reuse it, ask DuskCat24;
 - what comes from The Sims 3 belongs to Electronic Arts.
 
 The mod is provided as it is, without any warranty.
@@ -37,7 +37,7 @@ Le code de Better CAS est public pour que tout le monde puisse le lire, apprendr
 - avant de reprendre son code, ses fenêtres, ses images, ses textes ou les fichiers Babyborn dans un autre mod.
 
 **Non couvert par cette licence :**
-- le code des pastilles de couleurs (`src/BetterCASSwatches.cs`) vient du mod CAS Swatches et appartient à DuskCat24, qui l'a créé : c'est à DuskCat24 qu'il faut demander ;
+- le code des pastilles de couleurs (`src/BetterCASSwatches.cs`) vient du mod CAS Swatches et appartient à DuskCat24, qui l'a créé. Il est inclus ici avec son accord : pour le reprendre, demande à DuskCat24 ;
 - ce qui vient des Sims 3 appartient à Electronic Arts.
 
 Le mod est fourni tel quel, sans aucune garantie.

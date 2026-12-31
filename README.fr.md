@@ -90,7 +90,7 @@ Le code est public, mais demande d'abord : aucune version modifiée ne peut êtr
 ## Crédits
 
 - Better CAS est fait par SulSulJB (Jojobou).
-- Les pastilles de couleurs viennent du mod CAS Swatches, fait par DuskCat24.
+- Les pastilles de couleurs viennent du mod CAS Swatches, fait par DuskCat24 et inclus avec son accord.
 - MonoPatcher est fait par LazyDuchess. Il est obligatoire et n'est pas inclus.
 - Merci aux joueuses et joueurs qui testent le mod et signalent les bugs.
 
