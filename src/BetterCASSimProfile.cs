@@ -435,16 +435,22 @@ namespace BetterCAS
             try
             {
                 Add(lines, Text(PronounsKey, "Pronouns"), PronounName(Pronoun(sim)));
-                // Attraction and pregnancy exist from Young Adult on (as in "Name, age and gender").
+                // As in "Name, age and gender": attraction from Teen on, pregnancy from Young Adult on.
                 if (AtLeast(sim, CASAgeGenderFlags.YoungAdult))
                 {
                     byte attraction = BetterCASIdentity.PeekShown(sim, ChoiceId(sim, StoreAttraction));
                     Add(lines, Text(AttractionKey, "Attracted to"), AttractionName(attraction));
                     lines.Add(BetterCASFertilityOptions.Summary(ChoiceId(sim, StoreFertility), sim.Gender));
                 }
+                else if (AtLeast(sim, CASAgeGenderFlags.Teen))
+                {
+                    byte attraction = BetterCASIdentity.PeekChoice(sim, ChoiceId(sim, StoreAttraction));
+                    Add(lines, Text(AttractionKey, "Attracted to"), TeenAttractionName(attraction));
+                    lines.Add(Text(Prefix + "PregnancyAdultsOnly", "Pregnancy choices start at Young Adult."));
+                }
                 else
                 {
-                    lines.Add(Text(Prefix + "AdultsOnly", "Attraction and pregnancy choices start at Young Adult."));
+                    lines.Add(Text(Prefix + "AdultsOnly", "Attraction choices start at Teen, pregnancy choices at Young Adult."));
                 }
             }
             catch (Exception bcError)
@@ -516,6 +522,21 @@ namespace BetterCAS
                     return Text("BetterCAS/Caption/Basics:PronounThey", "They");
                 default:
                     return Text("BetterCAS/Caption/Basics:PronounHe", "He");
+            }
+        }
+
+        private static string TeenAttractionName(byte attraction)
+        {
+            switch (attraction)
+            {
+                case BetterCASAttraction.Men:
+                    return Text("BetterCAS/Caption/Basics:AttractionBoys", "Boys");
+                case BetterCASAttraction.Women:
+                    return Text("BetterCAS/Caption/Basics:AttractionGirls", "Girls");
+                case 0:
+                    return Text("BetterCAS/Caption/Basics:AttractionSearching", "Still figuring it out");
+                default:
+                    return AttractionName(attraction);
             }
         }
 

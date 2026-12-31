@@ -171,12 +171,18 @@ namespace BetterCAS
         // choice under, see BetterCASSimProfileData), then the Sim's orientation in the game.
         internal static byte PeekShown(SimDescription sim, ulong id)
         {
+            return Shown(sim, PeekChoice(sim, id));
+        }
+
+        // The choice alone, 0 if none.
+        internal static byte PeekChoice(SimDescription sim, ulong id)
+        {
             byte choice = FromCounters(sim);
             if (choice == 0)
             {
                 choice = BetterCASAttraction.TryGetChoice(id, out choice) ? StillChosen(sim, choice) : (byte)0;
             }
-            return Shown(sim, choice);
+            return choice;
         }
 
         // The player picks an orientation: counters + saved choice.
@@ -188,6 +194,18 @@ namespace BetterCAS
             }
             BetterCASAttraction.Set(BetterCASIdentityIds.Resolve(sim), choice);
             WriteCounters(sim, choice);
+        }
+
+        // "Still figuring it out" (teens): no choice, and the counters at the game's start value.
+        // They then follow the Sim's romances, as in the game without BetterCAS.
+        public static void ClearChoice(SimDescription sim)
+        {
+            if (sim == null)
+            {
+                return;
+            }
+            BetterCASAttraction.Set(BetterCASIdentityIds.Resolve(sim), 0);
+            WriteRawCounters(sim, 0, 0);
         }
 
         // The game's two counters as they are (BetterCASIdentityUndo). False if unreadable.

@@ -79,6 +79,7 @@
     <Compile Include="BetterCASTwinStyle.cs" />
     <Compile Include="BetterCASMemory.cs" />
     <Compile Include="BetterCASMessages.cs" />
+    <Compile Include="BetterCASMoles.cs" />
     <Compile Include="BetterCASWheelPaging.cs" />
     <Compile Include="BetterCASWorkClothes.cs" />
     <Compile Include="BetterCASAllClothes.cs" />

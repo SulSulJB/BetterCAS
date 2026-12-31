@@ -469,7 +469,8 @@ namespace BetterCAS
         // same height.
         private static float GenderTitleY { get { return BCScale.S(154f); } }
         private static float GenderSectionHeight { get { return BCScale.S(61f); } }        // title -> bottom of gender / pronoun buttons
-        private static float AttractionSectionHeight { get { return BCScale.S(61f); } }
+        // Teens: two rows of two buttons, for the fourth one ("Still figuring it out").
+        private static float AttractionSectionHeight { get { return BCScale.S(sTeenAttraction ? 103f : 61f); } }
         private static float AgeSectionHeight { get { return BCScale.S(61f); } }
         private static float SupernaturalSectionHeight { get { return BCScale.S(83f); } }
         private static float SkinSectionHeight { get { return BCScale.S(57f); } }
@@ -516,6 +517,7 @@ namespace BetterCAS
         private const uint AttractionMenButtonID = 0x0BCA5121;
         private const uint AttractionWomenButtonID = 0x0BCA5122;
         private const uint AttractionBothButtonID = 0x0BCA5123;
+        private const uint AttractionSearchingButtonID = 0x0BCA5125;   // teens only (0x0BCA5124 is the buttons' group)
         private const uint SkinFilterAllButtonID = 0x0BCA5111;
         private const uint SkinFilterEAButtonID = 0x0BCA5112;
         private const uint SkinFilterCCButtonID = 0x0BCA5113;
@@ -1327,7 +1329,8 @@ namespace BetterCAS
         // ================================================================ pronouns / attraction / pregnancy
 
         // Wires the buttons, shows or hides the identity rows and the right-hand column.
-        // Returns true if the rows are shown (Young Adult and older).
+        // Returns true if the Attraction row is shown (Teen and older; the other rows are for
+        // Young Adult and older).
         private static bool BCRefreshIdentityRows(CASBasics self)
         {
             // Draws the first clothing pages in advance.
@@ -1359,24 +1362,34 @@ namespace BetterCAS
             Button men = self.GetChildByID(AttractionMenButtonID, true) as Button;
             Button women = self.GetChildByID(AttractionWomenButtonID, true) as Button;
             Button both = self.GetChildByID(AttractionBothButtonID, true) as Button;
+            Button searching = self.GetChildByID(AttractionSearchingButtonID, true) as Button;
             bool hasAttraction = men != null && women != null && both != null;
+            bool teen = hasAttraction && searching != null && model.Age == CASAgeGenderFlags.Teen;
+            bool showAttraction = show || teen;
             if (hasAttraction)
             {
                 sWiredAttractionPanel = self;
                 BCWire(men, BCOnAttractionClick);
                 BCWire(women, BCOnAttractionClick);
                 BCWire(both, BCOnAttractionClick);
-                men.Visible = show;
-                women.Visible = show;
-                both.Visible = show;
+                men.Visible = showAttraction;
+                women.Visible = showAttraction;
+                both.Visible = showAttraction;
+                if (searching != null)
+                {
+                    BCWire(searching, BCOnAttractionClick);
+                    searching.Visible = teen;
+                }
+                BCPlaceAttraction(self, men, women, both, searching, teen);
                 BetterCASOwnIcons.Caption(men);   // captions in the theme's colour (a button's own cannot change)
                 BetterCASOwnIcons.Caption(women);
                 BetterCASOwnIcons.Caption(both);
+                BetterCASOwnIcons.Caption(searching);
             }
             BetterCASOwnIcons.Caption(he);
             BetterCASOwnIcons.Caption(she);
             BetterCASOwnIcons.Caption(they);
-            BCSetVisible(self.GetChildByID(AttractionLabelID, true), show);
+            BCSetVisible(self.GetChildByID(AttractionLabelID, true), showAttraction);
 
             if (show)
             {
@@ -1385,13 +1398,18 @@ namespace BetterCAS
                 he.Selected = pronoun == BetterCASPronouns.He;
                 she.Selected = pronoun == BetterCASPronouns.She;
                 they.Selected = pronoun == BetterCASPronouns.They;
-
-                if (hasAttraction)
+            }
+            if (hasAttraction && showAttraction)
+            {
+                SimDescription owner = BetterCASIdentitySession.SimFor(model);
+                // A teen with no choice is still figuring it out (0), whatever the romances so far.
+                byte attraction = teen ? BetterCASIdentity.GetChoice(owner) : BetterCASIdentity.GetShown(owner);
+                men.Selected = attraction == BetterCASAttraction.Men;
+                women.Selected = attraction == BetterCASAttraction.Women;
+                both.Selected = attraction == BetterCASAttraction.Both;
+                if (searching != null)
                 {
-                    byte attraction = BetterCASIdentity.GetShown(BetterCASIdentitySession.SimFor(model));
-                    men.Selected = attraction == BetterCASAttraction.Men;
-                    women.Selected = attraction == BetterCASAttraction.Women;
-                    both.Selected = attraction == BetterCASAttraction.Both;
+                    searching.Selected = teen && attraction == 0;
                 }
             }
 
@@ -1408,7 +1426,47 @@ namespace BetterCAS
             // (then the supernatural divider takes the full width, like EA).
             BCSetDividerHalf(self, SupernaturalDividerID, sFertilityShown);
 
-            return show;
+            return showAttraction;
+        }
+
+        private static bool sTeenAttraction;           // the row as last placed
+        private static WindowBase sAttractionPlacedOn;
+
+        // Young Adult and older: the three buttons of the BetterCAS layout, on one row. Teen:
+        // two rows of two, with the fourth button and the words for their age.
+        private static void BCPlaceAttraction(CASBasics self, Button men, Button women, Button both, Button searching, bool teen)
+        {
+            bool samePanel = sAttractionPlacedOn != null && !sAttractionPlacedOn.Disposed && sAttractionPlacedOn == self;
+            if (samePanel ? teen == sTeenAttraction : !teen)
+            {
+                sAttractionPlacedOn = self;
+                sTeenAttraction = teen;
+                return;   // already so (a new panel has the layout's own row)
+            }
+            sAttractionPlacedOn = self;
+            sTeenAttraction = teen;
+            if (teen)
+            {
+                BCPlaceButton(men, -3f, 19f, 152f);
+                BCPlaceButton(women, 150f, 19f, 305f);
+                BCPlaceButton(both, -3f, 61f, 152f);
+                BCPlaceButton(searching, 150f, 61f, 305f);
+                men.Caption = BetterCASText.Get("BetterCAS/Caption/Basics:AttractionBoys", "Boys");
+                women.Caption = BetterCASText.Get("BetterCAS/Caption/Basics:AttractionGirls", "Girls");
+            }
+            else
+            {
+                BCPlaceButton(men, -3f, 19f, 100.333f);
+                BCPlaceButton(women, 99.333f, 19f, 202.667f);
+                BCPlaceButton(both, 201.667f, 19f, 305f);
+                men.Caption = BetterCASText.Get("BetterCAS/Caption/Basics:AttractionMen", "Men");
+                women.Caption = BetterCASText.Get("BetterCAS/Caption/Basics:AttractionWomen", "Women");
+            }
+        }
+
+        private static void BCPlaceButton(Button button, float left, float top, float right)
+        {
+            button.Area = new Rect(BCScale.S(left), BCScale.S(top), BCScale.S(right), BCScale.S(top + 42f));
         }
 
         // "Pregnancy" section (right of "Supernatural type"): one button that opens the
@@ -1571,6 +1629,7 @@ namespace BetterCAS
                 case AttractionMenButtonID: attraction = BetterCASAttraction.Men; break;
                 case AttractionWomenButtonID: attraction = BetterCASAttraction.Women; break;
                 case AttractionBothButtonID: attraction = BetterCASAttraction.Both; break;
+                case AttractionSearchingButtonID: attraction = 0; break;   // no choice
                 default: return;
             }
 
@@ -1583,7 +1642,14 @@ namespace BetterCAS
                 // (BetterCASIdentitySession.cs).
                 SimDescription owner = BetterCASIdentitySession.SimFor(model);
                 BetterCASIdentityUndo.Remember(owner);   // a discarded Create-a-Sim gives it back
-                BetterCASIdentity.SetChoice(owner, attraction);
+                if (attraction != 0)
+                {
+                    BetterCASIdentity.SetChoice(owner, attraction);
+                }
+                else
+                {
+                    BetterCASIdentity.ClearChoice(owner);
+                }
             }
             catch (Exception bcError)
             {
@@ -1596,7 +1662,8 @@ namespace BetterCAS
             }
         }
 
-        // Pronouns, attraction and pregnancy: Young Adult and older only.
+        // Pronouns and pregnancy: Young Adult and older only. Attraction: also Teen, who already
+        // have romances with other teens in the game (BCRefreshIdentityRows).
         private static bool BCIdentityAllowed(CASAgeGenderFlags age)
         {
             return (age & (CASAgeGenderFlags.YoungAdult | CASAgeGenderFlags.Adult | CASAgeGenderFlags.Elder)) != CASAgeGenderFlags.None;

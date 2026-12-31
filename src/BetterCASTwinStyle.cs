@@ -90,6 +90,7 @@ namespace BetterCAS
             new Twin(0x0BCA5104U, 0x0BCA5104U, Basics, Toddler, Role.Icon),             // Babyborn
             new Twin(0x0BCA5101U, 0x0BCA5103U, Basics, Female, Role.TextFromIcon),      // Pronouns
             new Twin(0x0BCA5121U, 0x0BCA5123U, Basics, Adult, Role.TextFromIcon),       // Attraction
+            new Twin(0x0BCA5125U, 0x0BCA5125U, Basics, Adult, Role.TextFromIcon),       // Attraction, teens
             new Twin(0x0BCA5111U, 0x0BCA5113U, Dialog, DialogOk, Role.TextFromText),    // skin filters
             new Twin(0x0BCA5153U, 0x0BCA5153U, Dialog, DialogOk, Role.TextFromText),    // Scales
             new Twin(0x0BCA5167U, 0x0BCA5167U, Dialog, DialogOk, Role.TextFromText),    // Sire

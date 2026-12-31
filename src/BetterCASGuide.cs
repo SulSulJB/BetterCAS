@@ -160,11 +160,12 @@ namespace BetterCAS
                 "Pronouns\n\nChoose He, She or They for your Sim. The game texts about this Sim then use the " +
                     "matching form: He uses the masculine texts, She the feminine texts. The game has no neutral " +
                     "texts, so with They it keeps the form of the Sim's gender.\n\nOnly the texts change: the Sim's " +
-                    "gender, clothes, animations and pregnancy stay the same.\n\nPronouns, Attraction and Pregnancy " +
-                    "appear for Young Adults and older.",
+                    "gender, clothes, animations and pregnancy stay the same.\n\nAttraction appears for Teens and " +
+                    "older, Pronouns and Pregnancy for Young Adults and older.",
                 "Attraction\n\nMen, Women or Both: choose who your Sim is attracted to.\n\nWithout BetterCAS, " +
                     "the game slowly changes a Sim's attraction after each romantic interaction. With a choice made " +
-                    "here, it stays the way you set it.",
+                    "here, it stays the way you set it.\n\nTeens choose which other teens they have crushes on. " +
+                    "With \"Still figuring it out\", nothing is decided: the game follows their romances.",
                 "Pregnancy\n\nThe Options button asks two questions, like in The Sims 4: can this Sim get " +
                     "pregnant, and can this Sim get other Sims pregnant? Rest the mouse on the button to see the " +
                     "current answers.\n\nA \"No\" prevents any baby: Try for Baby is gone, and WooHoo no longer " +
