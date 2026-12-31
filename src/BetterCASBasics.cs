@@ -495,7 +495,8 @@ namespace BetterCAS
         private const float SkinPopupBottomPad = 12f;      // room under the last row (EA's 8 left the last row on the frame)
         private const float SkinPopupWidth = 270f;         // popup and grid as the layout has them
         private const float SkinGridWidth = 254f;
-        private const float SkinBarRoom = 24f;             // the grid's own scroll bar, right of the cells
+        private const float SkinBarRoom = 30f;             // the grid's own scroll bar (24 px), right of the cells
+        private const float SkinBarGap = 3f;               // from the cells' area (the game puts the bar 2 px inside it)
         private const uint SkinBarOffAlpha = 0x66000000U;   // as the pictures that are off (BetterCASOutfitCopy)
         private const int SkinColumns = 6;
 
@@ -981,6 +982,13 @@ namespace BetterCAS
             {
                 sSkinBar = bar;
                 sSkinBarShade = bar.ShadeColor;
+            }
+            // As much room on its left as on its right. Placed from the cells' area each time:
+            // the bar follows that area's right edge when the grid's size changes.
+            WindowBase cells = bar.Parent;
+            if (cells != null)
+            {
+                bar.Position = new Vector2(cells.Area.Width + BCScale.S(SkinBarGap), bar.Position.y);
             }
             bool more = grid.Count > (int)grid.VisibleRows * SkinColumns;
             bar.Visible = true;
