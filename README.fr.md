@@ -65,6 +65,7 @@ Le mod est fait pour les versions 1.67 et 1.69 du jeu. Il marche avec le jeu de 
 | XCAS de CmarNYC **ou** NRaas Expanded Tattoo | Chacun marche. N'utilise pas les deux : ils ajoutent les mêmes endroits à tatouer. |
 | Package Smooth Patch (LazyDuchess) | Conflit. Utilise plutôt le Smooth Patch de S3SS. |
 | More Columns (Arro) | Conflit. |
+| Store Button | Conflit. |
 
 ## Signaler un bug
 
