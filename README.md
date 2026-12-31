@@ -4,7 +4,7 @@ A mod for **The Sims 3** that makes Create-a-Sim faster and easier to use.
 
 *[Lire en français](README.fr.md)*
 
-Current version: **2.2** (25 December 2026). Version 2.2.1 is being tested. What changed: [CHANGELOG.md](CHANGELOG.md).
+Current version: **2.2.1** (31 December 2026). What changed: [CHANGELOG.md](CHANGELOG.md).
 
 Better CAS is a fan-made mod. It is not affiliated with or endorsed by Electronic Arts or Maxis.
 

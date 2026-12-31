@@ -4,7 +4,7 @@ Un mod pour **Les Sims 3** qui rend le Créer un Sim plus rapide et plus facile 
 
 *[Read in English](README.md)*
 
-Version actuelle : **2.2** (25 décembre 2026). La version 2.2.1 est en test. Les changements : [CHANGELOG.md](CHANGELOG.md#en-français).
+Version actuelle : **2.2.1** (31 décembre 2026). Les changements : [CHANGELOG.md](CHANGELOG.md#en-français).
 
 Better CAS est un mod de fan. Il n'est ni affilié à Electronic Arts ou Maxis, ni approuvé par eux.
 

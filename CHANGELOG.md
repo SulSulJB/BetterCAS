@@ -2,7 +2,7 @@
 
 *En français [plus bas](#en-français).*
 
-## 2.2.1 (in test)
+## 2.2.1 (31 December 2026)
 
 - **Less memory in Create-a-Sim.** With a lot of custom content, the game could run out of memory (it can only use 4 GB) and crash. The Clothing screen drew the pictures of the whole catalog ahead of time while the mouse rested: now only the two next pages and the one before, as in Hair and Makeup. About four times fewer pictures are prepared on the loading screen. A page far away can take a moment to draw the first time.
 - **Less memory back in the world.** What was read of the hairstyles and hats stayed in memory for the whole session: with a lot of custom content, it is now let go when Create-a-Sim closes.
@@ -159,7 +159,7 @@ Fixed:
 
 ## En français
 
-### 2.2.1 (en test)
+### 2.2.1 (31 décembre 2026)
 
 - **Moins de mémoire dans Créer un Sim.** Avec beaucoup de contenu personnalisé, le jeu pouvait manquer de mémoire (il ne peut utiliser que 4 Go) et planter. L'écran Vêtements dessinait d'avance les images de tout le catalogue quand la souris ne bougeait pas : maintenant, seulement les deux pages suivantes et la précédente, comme pour les cheveux et le maquillage. Environ quatre fois moins d'images sont préparées pendant l'écran de chargement. Une page lointaine peut prendre un moment à se dessiner la première fois.
 - **Moins de mémoire de retour dans le monde.** Ce qui était lu des coiffures et des chapeaux restait en mémoire pour toute la partie : avec beaucoup de contenu personnalisé, c'est maintenant libéré à la fermeture de Créer un Sim.
